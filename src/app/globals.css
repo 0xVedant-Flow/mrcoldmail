@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 7%; /* #0B0F1A */
+    --foreground: 213 31% 91%;
+
+    --muted: 213 31% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --popover: 222 47% 7%;
+    --popover-foreground: 213 31% 91%;
+
+    --card: 222 47% 11%; /* #111827 */
+    --card-foreground: 213 31% 91%;
+
+    --border: 213 31% 15%;
+    --input: 213 31% 15%;
+
+    --primary: 217 91% 60%; /* #3B82F6 */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 213 31% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --accent: 213 31% 20%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%; /* #EF4444 */
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 71% 45%; /* #22C55E */
+    --success-foreground: 210 40% 98%;
+
+    --warning: 38 92% 50%; /* #F59E0B */
+    --warning-foreground: 210 40% 98%;
+
+    --ring: 217 91% 60%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    background-color: #0B0F1A;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight text-white;
+  }
+}
+
+.glass-panel {
+  background: rgba(31, 41, 55, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.premium-glow {
+  box-shadow: 0 0 40px -10px rgba(59, 130, 246, 0.5);
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #3B82F6, #6366F1);
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #60A5FA, #818CF8, #A78BFA);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
